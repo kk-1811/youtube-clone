@@ -1,0 +1,230 @@
+body{
+  font-family: arial;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  padding: 0%;
+}
+
+.header{
+  width: 100%;
+  height: 90px;
+  display: flex;
+  align-items: center;
+}
+.menu{
+  width: 45px;
+  height: 40px;
+  margin-right: 15px;
+}
+
+.ytube{
+  width: 110px;
+  height: 36px;
+  margin-right: 450px;
+}
+
+.bar{
+  width: 170px;
+  padding: 10px;
+  border: 1px solid rgb(173, 173, 173);
+  font-size: medium;
+  border-radius: 20px 0px 0px 20px;
+}
+
+.searchicon{
+  width: 38px;
+  margin-left: -1px;
+  border: 1px solid rgb(173, 173, 173);
+  padding-top: 0.5px;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-radius: 0px 20px 20px 0px;
+}
+
+.mic{
+  width: 35px;
+  height: 35px;
+  margin-left: 15px;
+  border: none;
+  padding: 2px;
+  border-radius: 50%;
+  background-color: rgb(241, 240, 240);
+}
+.createv{
+  width: 44px;
+  height: 47px;
+  margin-left: 350px;
+}
+.bell{
+  width: 45px;
+  height: 45px;
+  margin-left: 20px;
+}
+
+.appsicon{
+  width: 25px;
+  height: 25px;
+  margin-left: 20px;
+}
+.prof{
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  margin-left: 20px;
+  margin-right: 20px;
+  border-radius: 50%;
+}
+
+.sidebar{
+  width: 5%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.icon0{
+  width: 25px;
+  margin-top: 30px;
+  margin-left: 25px;
+  padding-bottom: 15px;
+}
+
+.icon1{
+  width: 25px;
+  margin-top: 30px;
+  margin-left: 25px;
+  padding-bottom: 15px;
+}
+
+.icon2{
+  width: 25px;
+  margin-top: 40px;
+  margin-left: 25px;
+}
+
+.icon3{
+  width: 25px;
+  margin-top: 40px;
+  margin-left: 25px;
+}
+
+.icon4{
+  width: 25px;
+  margin-top: 40px;
+  margin-left: 25px;
+}  
+
+.icon5{
+  width: 25px;
+  margin-top: 40px;
+  margin-left: 25px;
+}
+
+.ictext1{
+  font-size: x-small;
+  margin-left: -30px;
+  margin-top: 20px;
+}
+
+.ictext2{
+  font-size: x-small;
+   margin-left: -34px;
+}
+
+.ictext3{
+  font-size: x-small;
+  margin-left: 8px;
+}
+
+.ictext4{
+  font-size: x-small;
+  margin-left: 17px;
+  margin-right: 6px;
+}
+.ictext5{
+  font-size: x-small;
+  margin-left: 5px;
+
+}
+.ictext6{
+  font-size: x-small;
+  margin-left: 22px;
+  margin-right: 6px;
+}
+
+.maincontent{
+  width: 100%;
+  height: 300px;
+  margin-right: 0%;
+  margin-left: 15px;
+  padding-top: 20px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+.con1{
+  width: 320px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  padding-left: 15px;
+  margin-right: 15px;
+  cursor: pointer;
+}
+
+
+.thumbsize1{
+  width: 300px;
+  margin-right: 0%;
+  border-radius: 5px;
+  border: 1px solid rgb(244, 244, 244);
+}
+.thumbsize{
+  width: 300px;
+  margin-right: 0%;
+  border-radius: 5px;
+}
+
+.profsize{
+  width: 45px;
+  height: 45px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-top: 7px;
+}
+
+.conth{
+  text-align: start;
+  font-size: medium;
+  line-height: 19px;
+  width: 250px;
+  margin-top: 12px;
+  margin-left: 10px;
+}
+
+.auth{
+  margin-left: 55px;
+  margin-top: 10px;
+  font-size: small;
+  color: rgb(110, 110, 110);
+}
+.views{
+  font-size: small;
+  margin-left: 55px;
+  margin-top: 3px;
+  color: rgb(110, 110, 110);
+
+}
+
+.phase{
+  display: flex;
+  padding-right: 0%;
+  margin-right: 0%;
+}
+
+.content{
+  display: flex;
+  flex-direction: row;
+  padding: 0px;
+  margin: 0px ;
+}
